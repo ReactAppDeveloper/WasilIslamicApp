@@ -1,0 +1,17 @@
+R_DEF: Internal format may change without notice
+local
+color status_bar_color
+drawable bgsplash
+drawable ic_notification
+drawable logo
+drawable rn_edit_text_material
+id splashLogo
+id versionText
+integer react_native_dev_server_port
+layout launch_screen
+mipmap appicon
+mipmap ic_launcher
+mipmap ic_launcher_round
+raw azan
+string app_name
+style AppTheme

@@ -1,0 +1,394 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.wasilislamicapp"
+4    android:versionCode="33"
+5    android:versionName="2.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="28"
+9        android:targetSdkVersion="36" />
+10    <!-- Required Permissions -->
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:4:3-65
+11-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:4:20-62
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:5:3-77
+12-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:5:20-74
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:6:3-79
+13-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:6:20-76
+14    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+14-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:7:3-74
+14-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:7:20-71
+15    <uses-permission android:name="android.permission.VIBRATE" />
+15-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:8:3-64
+15-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:8:20-61
+16    <uses-permission android:name="android.permission.WAKE_LOCK" />
+16-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:9:3-66
+16-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:9:20-63
+17    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+17-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:10:3-79
+17-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:10:20-76
+18    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+18-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:11:3-93
+18-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:11:20-90
+19    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+19-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:12:3-75
+19-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:12:20-72
+20    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+20-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:13:3-75
+20-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:13:20-72
+21    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+21-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:14:3-77
+21-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:14:20-74
+22    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+22-->[:react-native-track-player] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-track-player/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:5-92
+22-->[:react-native-track-player] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-track-player/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:22-89
+23
+24    <queries>
+24-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-17:15
+25        <intent>
+25-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-10:18
+26            <action android:name="org.chromium.intent.action.PAY" />
+26-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-69
+26-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:21-66
+27        </intent>
+28        <intent>
+28-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:9-13:18
+29            <action android:name="org.chromium.intent.action.IS_READY_TO_PAY" />
+29-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:13-81
+29-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:21-78
+30        </intent>
+31        <intent>
+31-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:9-16:18
+32            <action android:name="org.chromium.intent.action.UPDATE_PAYMENT_DETAILS" />
+32-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:13-88
+32-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:21-85
+33        </intent>
+34
+35        <package android:name="androidx.test.orchestrator" />
+35-->[androidx.test:runner:1.4.0] /Users/mac/.gradle/caches/8.12/transforms/1bf41679d4dc44141dab90e7efbbc237/transformed/runner-1.4.0/AndroidManifest.xml:25:9-62
+35-->[androidx.test:runner:1.4.0] /Users/mac/.gradle/caches/8.12/transforms/1bf41679d4dc44141dab90e7efbbc237/transformed/runner-1.4.0/AndroidManifest.xml:25:18-59
+36        <package android:name="androidx.test.services" />
+36-->[androidx.test:runner:1.4.0] /Users/mac/.gradle/caches/8.12/transforms/1bf41679d4dc44141dab90e7efbbc237/transformed/runner-1.4.0/AndroidManifest.xml:26:9-58
+36-->[androidx.test:runner:1.4.0] /Users/mac/.gradle/caches/8.12/transforms/1bf41679d4dc44141dab90e7efbbc237/transformed/runner-1.4.0/AndroidManifest.xml:26:18-55
+37        <package android:name="com.google.android.apps.common.testing.services" />
+37-->[androidx.test:runner:1.4.0] /Users/mac/.gradle/caches/8.12/transforms/1bf41679d4dc44141dab90e7efbbc237/transformed/runner-1.4.0/AndroidManifest.xml:27:9-83
+37-->[androidx.test:runner:1.4.0] /Users/mac/.gradle/caches/8.12/transforms/1bf41679d4dc44141dab90e7efbbc237/transformed/runner-1.4.0/AndroidManifest.xml:27:18-80
+38    </queries>
+39
+40    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- Required to read and write the expansion files on shared storage -->
+40-->[:react-native-community_netinfo] /Users/mac/Documents/WasilIslamicApp/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-79
+40-->[:react-native-community_netinfo] /Users/mac/Documents/WasilIslamicApp/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:22-76
+41    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" /> <!-- Required to read and write the expansion files on shared storage for Android 11 -->
+41-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:5-81
+41-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:22-78
+42    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" /> <!-- Required to to download files without a notification -->
+42-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:29:5-80
+42-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:29:22-77
+43    <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" />
+43-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:32:5-88
+43-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:32:22-85
+44    <!--
+45    This manifest file is used only by Gradle to configure debug-only capabilities
+46    for React Native Apps.
+47    -->
+48    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+48-->[com.facebook.react:react-android:0.78.3] /Users/mac/.gradle/caches/8.12/transforms/9eeed8a7f7af1a3aace4b93d0f1dad91/transformed/jetified-react-android-0.78.3-debug/AndroidManifest.xml:16:5-78
+48-->[com.facebook.react:react-android:0.78.3] /Users/mac/.gradle/caches/8.12/transforms/9eeed8a7f7af1a3aace4b93d0f1dad91/transformed/jetified-react-android-0.78.3-debug/AndroidManifest.xml:16:22-75
+49
+50    <permission
+50-->[androidx.core:core:1.17.0] /Users/mac/.gradle/caches/8.12/transforms/3f2c704894c706d0f9eb69ac7636bb4a/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+51        android:name="com.wasilislamicapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+51-->[androidx.core:core:1.17.0] /Users/mac/.gradle/caches/8.12/transforms/3f2c704894c706d0f9eb69ac7636bb4a/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+52        android:protectionLevel="signature" />
+52-->[androidx.core:core:1.17.0] /Users/mac/.gradle/caches/8.12/transforms/3f2c704894c706d0f9eb69ac7636bb4a/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+53
+54    <uses-permission android:name="com.wasilislamicapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+54-->[androidx.core:core:1.17.0] /Users/mac/.gradle/caches/8.12/transforms/3f2c704894c706d0f9eb69ac7636bb4a/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+54-->[androidx.core:core:1.17.0] /Users/mac/.gradle/caches/8.12/transforms/3f2c704894c706d0f9eb69ac7636bb4a/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+55
+56    <application
+56-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:16:5-61:19
+57        android:name="com.wasilislamicapp.MainApplication"
+57-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:17:5-36
+58        android:allowBackup="false"
+58-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:23:5-32
+59        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+59-->[androidx.core:core:1.17.0] /Users/mac/.gradle/caches/8.12/transforms/3f2c704894c706d0f9eb69ac7636bb4a/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+60        android:configChanges="keyboardHidden|orientation|screenSize"
+60-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:27:5-66
+61        android:debuggable="true"
+62        android:extractNativeLibs="false"
+63        android:icon="@mipmap/appicon"
+63-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:19:5-35
+64        android:label="@string/app_name"
+64-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:18:5-37
+65        android:largeHeap="true"
+65-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:26:5-29
+66        android:requestLegacyExternalStorage="true"
+66-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:22:5-48
+67        android:roundIcon="@mipmap/appicon"
+67-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:20:5-40
+68        android:supportsRtl="true"
+68-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:25:5-31
+69        android:theme="@style/AppTheme"
+69-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:24:5-36
+70        android:usesCleartextTraffic="true" >
+70-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:21:5-40
+71        <activity
+71-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:29:5-42:16
+72            android:name="com.wasilislamicapp.MainActivity"
+72-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:30:7-35
+73            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+73-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:35:7-116
+74            android:exported="true"
+74-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:36:7-30
+75            android:hardwareAccelerated="true"
+75-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:37:7-41
+76            android:label="@string/app_name"
+76-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:31:7-39
+77            android:launchMode="singleTask"
+77-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:32:7-38
+78            android:screenOrientation="portrait"
+78-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:33:7-43
+79            android:windowSoftInputMode="adjustResize" >
+79-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:34:7-49
+80            <intent-filter>
+80-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:38:7-41:23
+81                <action android:name="android.intent.action.MAIN" />
+81-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:39:9-61
+81-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:39:17-58
+82
+83                <category android:name="android.intent.category.LAUNCHER" />
+83-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:40:9-69
+83-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:40:19-66
+84            </intent-filter>
+85        </activity>
+86
+87        <service
+87-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:43:6-46:36
+88            android:name="com.wasilislamicapp.AzanService"
+88-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:44:9-36
+89            android:exported="false"
+89-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:46:9-33
+90            android:foregroundServiceType="mediaPlayback" />
+90-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:45:9-54
+91
+92        <receiver android:name="com.wasilislamicapp.AlarmReceiver" />
+92-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:47:5-47
+92-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:47:15-44
+93        <receiver
+93-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:48:5-70
+94            android:name="com.wasilislamicapp.AzanReceiver"
+94-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:48:15-43
+95            android:exported="true" />
+95-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:48:44-67
+96        <receiver
+96-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:49:3-57:12
+97            android:name="com.wasilislamicapp.BootReceiver"
+97-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:50:5-33
+98            android:enabled="true"
+98-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:51:5-27
+99            android:exported="true"
+99-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:52:5-28
+100            android:permission="android.permission.RECEIVE_BOOT_COMPLETED" >
+100-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:53:5-67
+101            <intent-filter>
+101-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:54:5-56:21
+102                <action android:name="android.intent.action.BOOT_COMPLETED" />
+102-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:55:9-71
+102-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:55:17-68
+103            </intent-filter>
+104        </receiver>
+105
+106        <meta-data
+106-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:58:1-60:28
+107            android:name="com.google.android.gms.wallet.api.enabled"
+107-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:59:5-61
+108            android:value="true" /> <!-- The main service, handles playback, playlists and media buttons -->
+108-->/Users/mac/Documents/WasilIslamicApp/android/app/src/main/AndroidManifest.xml:60:5-25
+109        <service
+109-->[:react-native-track-player] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-track-player/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:9-22:19
+110            android:name="com.doublesymmetry.trackplayer.service.MusicService"
+110-->[:react-native-track-player] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-track-player/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:13-79
+111            android:enabled="true"
+111-->[:react-native-track-player] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-track-player/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:16:13-35
+112            android:exported="true"
+112-->[:react-native-track-player] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-track-player/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:17:13-36
+113            android:foregroundServiceType="mediaPlayback" >
+113-->[:react-native-track-player] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-track-player/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:13-58
+114            <intent-filter>
+114-->[:react-native-track-player] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-track-player/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:13-21:29
+115                <action android:name="android.intent.action.MEDIA_BUTTON" />
+115-->[:react-native-track-player] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-track-player/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:17-77
+115-->[:react-native-track-player] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-track-player/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:25-74
+116            </intent-filter>
+117        </service>
+118
+119        <provider
+119-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:9-28:20
+120            android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider"
+120-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:21:13-83
+121            android:authorities="com.wasilislamicapp.fileprovider"
+121-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:22:13-64
+122            android:exported="false"
+122-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:13-37
+123            android:grantUriPermissions="true" >
+123-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:13-47
+124            <meta-data
+124-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-27:63
+125                android:name="android.support.FILE_PROVIDER_PATHS"
+125-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:17-67
+126                android:resource="@xml/file_provider_paths" />
+126-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:17-60
+127        </provider>
+128        <provider
+128-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:9-43:20
+129            android:name="com.ReactNativeBlobUtil.Utils.FileProvider"
+129-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:36:13-70
+130            android:authorities="com.wasilislamicapp.provider"
+130-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:13-60
+131            android:exported="false"
+131-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:38:13-37
+132            android:grantUriPermissions="true" >
+132-->[:react-native-blob-util] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:13-47
+133            <meta-data
+133-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-27:63
+134                android:name="android.support.FILE_PROVIDER_PATHS"
+134-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:17-67
+135                android:resource="@xml/provider_paths" />
+135-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:17-60
+136        </provider>
+137        <provider
+137-->[:react-native-image-picker] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-16:20
+138            android:name="com.imagepicker.ImagePickerProvider"
+138-->[:react-native-image-picker] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-63
+139            android:authorities="com.wasilislamicapp.imagepickerprovider"
+139-->[:react-native-image-picker] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:13-71
+140            android:exported="false"
+140-->[:react-native-image-picker] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:13-37
+141            android:grantUriPermissions="true" >
+141-->[:react-native-image-picker] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:13-47
+142            <meta-data
+142-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-27:63
+143                android:name="android.support.FILE_PROVIDER_PATHS"
+143-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:17-67
+144                android:resource="@xml/imagepicker_provider_paths" />
+144-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:17-60
+145        </provider>
+146        <provider
+146-->[:react-native-share] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-16:20
+147            android:name="cl.json.RNShareFileProvider"
+147-->[:react-native-share] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-55
+148            android:authorities="com.wasilislamicapp.rnshare.fileprovider"
+148-->[:react-native-share] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:13-72
+149            android:exported="false"
+149-->[:react-native-share] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:13-37
+150            android:grantUriPermissions="true" >
+150-->[:react-native-share] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:13-47
+151            <meta-data
+151-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-27:63
+152                android:name="android.support.FILE_PROVIDER_PATHS"
+152-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:17-67
+153                android:resource="@xml/share_download_paths" />
+153-->[:react-native-webview] /Users/mac/Documents/WasilIslamicApp/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:17-60
+154        </provider>
+155
+156        <activity
+156-->[com.facebook.react:react-android:0.78.3] /Users/mac/.gradle/caches/8.12/transforms/9eeed8a7f7af1a3aace4b93d0f1dad91/transformed/jetified-react-android-0.78.3-debug/AndroidManifest.xml:19:9-21:40
+157            android:name="com.facebook.react.devsupport.DevSettingsActivity"
+157-->[com.facebook.react:react-android:0.78.3] /Users/mac/.gradle/caches/8.12/transforms/9eeed8a7f7af1a3aace4b93d0f1dad91/transformed/jetified-react-android-0.78.3-debug/AndroidManifest.xml:20:13-77
+158            android:exported="false" />
+158-->[com.facebook.react:react-android:0.78.3] /Users/mac/.gradle/caches/8.12/transforms/9eeed8a7f7af1a3aace4b93d0f1dad91/transformed/jetified-react-android-0.78.3-debug/AndroidManifest.xml:21:13-37
+159        <activity
+159-->[com.google.android.gms:play-services-base:17.5.0] /Users/mac/.gradle/caches/8.12/transforms/b3eee0dbfe57185b41b85c46e4826dce/transformed/jetified-play-services-base-17.5.0/AndroidManifest.xml:23:9-26:75
+160            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+160-->[com.google.android.gms:play-services-base:17.5.0] /Users/mac/.gradle/caches/8.12/transforms/b3eee0dbfe57185b41b85c46e4826dce/transformed/jetified-play-services-base-17.5.0/AndroidManifest.xml:24:13-79
+161            android:exported="false"
+161-->[com.google.android.gms:play-services-base:17.5.0] /Users/mac/.gradle/caches/8.12/transforms/b3eee0dbfe57185b41b85c46e4826dce/transformed/jetified-play-services-base-17.5.0/AndroidManifest.xml:25:13-37
+162            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+162-->[com.google.android.gms:play-services-base:17.5.0] /Users/mac/.gradle/caches/8.12/transforms/b3eee0dbfe57185b41b85c46e4826dce/transformed/jetified-play-services-base-17.5.0/AndroidManifest.xml:26:13-72
+163
+164        <meta-data
+164-->[com.google.android.gms:play-services-basement:17.5.0] /Users/mac/.gradle/caches/8.12/transforms/da23694b7b90c3d4ff35620ede6b3517/transformed/jetified-play-services-basement-17.5.0/AndroidManifest.xml:23:9-25:69
+165            android:name="com.google.android.gms.version"
+165-->[com.google.android.gms:play-services-basement:17.5.0] /Users/mac/.gradle/caches/8.12/transforms/da23694b7b90c3d4ff35620ede6b3517/transformed/jetified-play-services-basement-17.5.0/AndroidManifest.xml:24:13-58
+166            android:value="@integer/google_play_services_version" />
+166-->[com.google.android.gms:play-services-basement:17.5.0] /Users/mac/.gradle/caches/8.12/transforms/da23694b7b90c3d4ff35620ede6b3517/transformed/jetified-play-services-basement-17.5.0/AndroidManifest.xml:25:13-66
+167
+168        <provider
+168-->[androidx.emoji2:emoji2:1.3.0] /Users/mac/.gradle/caches/8.12/transforms/ec3cff1dd045482225ca91a1c9a305a5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+169            android:name="androidx.startup.InitializationProvider"
+169-->[androidx.emoji2:emoji2:1.3.0] /Users/mac/.gradle/caches/8.12/transforms/ec3cff1dd045482225ca91a1c9a305a5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+170            android:authorities="com.wasilislamicapp.androidx-startup"
+170-->[androidx.emoji2:emoji2:1.3.0] /Users/mac/.gradle/caches/8.12/transforms/ec3cff1dd045482225ca91a1c9a305a5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+171            android:exported="false" >
+171-->[androidx.emoji2:emoji2:1.3.0] /Users/mac/.gradle/caches/8.12/transforms/ec3cff1dd045482225ca91a1c9a305a5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+172            <meta-data
+172-->[androidx.emoji2:emoji2:1.3.0] /Users/mac/.gradle/caches/8.12/transforms/ec3cff1dd045482225ca91a1c9a305a5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+173                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+173-->[androidx.emoji2:emoji2:1.3.0] /Users/mac/.gradle/caches/8.12/transforms/ec3cff1dd045482225ca91a1c9a305a5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+174                android:value="androidx.startup" />
+174-->[androidx.emoji2:emoji2:1.3.0] /Users/mac/.gradle/caches/8.12/transforms/ec3cff1dd045482225ca91a1c9a305a5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+175            <meta-data
+175-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/mac/.gradle/caches/8.12/transforms/15b7684ecbd5d713ffb8be58b214a18c/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+176                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+176-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/mac/.gradle/caches/8.12/transforms/15b7684ecbd5d713ffb8be58b214a18c/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+177                android:value="androidx.startup" />
+177-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/mac/.gradle/caches/8.12/transforms/15b7684ecbd5d713ffb8be58b214a18c/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+178            <meta-data
+178-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+179                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+179-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+180                android:value="androidx.startup" />
+180-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+181        </provider>
+182
+183        <receiver
+183-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+184            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+184-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+185            android:directBootAware="false"
+185-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+186            android:enabled="true"
+186-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+187            android:exported="true"
+187-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+188            android:permission="android.permission.DUMP" >
+188-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+189            <intent-filter>
+189-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+190                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+190-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+190-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+191            </intent-filter>
+192            <intent-filter>
+192-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+193                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+193-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+193-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+194            </intent-filter>
+195            <intent-filter>
+195-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+196                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+196-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+196-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+197            </intent-filter>
+198            <intent-filter>
+198-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+199                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+199-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+199-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mac/.gradle/caches/8.12/transforms/5542ff11f81d2777183aaaf8bc61ddc0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+200            </intent-filter>
+201        </receiver>
+202
+203        <meta-data
+203-->[com.facebook.soloader:soloader:0.12.1] /Users/mac/.gradle/caches/8.12/transforms/b37db89cceeeeba2b9b01b6f34a951b1/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:12:9-14:37
+204            android:name="com.facebook.soloader.enabled"
+204-->[com.facebook.soloader:soloader:0.12.1] /Users/mac/.gradle/caches/8.12/transforms/b37db89cceeeeba2b9b01b6f34a951b1/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:13:13-57
+205            android:value="false" />
+205-->[com.facebook.soloader:soloader:0.12.1] /Users/mac/.gradle/caches/8.12/transforms/b37db89cceeeeba2b9b01b6f34a951b1/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:14:13-34
+206    </application>
+207
+208</manifest>

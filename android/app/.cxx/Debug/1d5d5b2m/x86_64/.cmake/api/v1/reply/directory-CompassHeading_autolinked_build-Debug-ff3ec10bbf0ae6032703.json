@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "CompassHeading_autolinked_build",
+		"source" : "/Users/mac/Documents/New/WasilIslamicApp/node_modules/react-native-compass-heading/android/build/generated/source/codegen/jni"
+	}
+}

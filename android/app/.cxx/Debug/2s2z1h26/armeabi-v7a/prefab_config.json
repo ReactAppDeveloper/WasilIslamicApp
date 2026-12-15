@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "prefabPath": "/Users/mac/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.1.0/aa32fec809c44fa531f01dcfb739b5b3304d3050/cli-2.1.0-all.jar",
+  "packages": [
+    "/Users/mac/.gradle/caches/8.12/transforms/9eeed8a7f7af1a3aace4b93d0f1dad91/transformed/jetified-react-android-0.78.3-debug/prefab",
+    "/Users/mac/Documents/WasilIslamicApp/node_modules/react-native-reanimated/android/build/intermediates/prefab_package/debug/prefab",
+    "/Users/mac/.gradle/caches/8.12/transforms/8606bfb9fbc58d32457e7bfd6bc86bb3/transformed/jetified-hermes-android-0.78.3-debug/prefab",
+    "/Users/mac/.gradle/caches/8.12/transforms/8db6eb370439c2ef86a1b4c2943dd7ae/transformed/jetified-fbjni-0.7.0/prefab"
+  ]
+}

@@ -1,0 +1,6 @@
+module Pods_wasil {
+  umbrella header "Pods-wasil-umbrella.h"
+
+  export *
+  module * { export * }
+}
